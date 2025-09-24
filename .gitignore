@@ -1,0 +1,11 @@
+.env
+venv/
+outputs/
+__pycache__/
+*.mp3
+*.wav
+.vscode/
+.DS_Store
+upload_logs.txt
+dist/
+build/
